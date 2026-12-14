@@ -3,7 +3,7 @@ layout: post
 title: "The pen is mightier than the (key)board"
 date: 2026-12-14
 tags: [ai, llms, agentic engineering, design, diagrams, whiteboarding]
-summary: "LLMs are made of text, but prose isn't always the best way to think with them. The whiteboard's constraints work just as well on machines as on people."
+summary: "Some musings on whiteboards, diagrams and what they can do for working with LLMs."
 ---
 
 A recent reflection on my use of LLMs has been on effectively communicating with
@@ -18,14 +18,14 @@ disciplines has invited some of my most valuable contributions, and I can't help
 but feel it's the same with the thinking machines we now feed reams of prose.
 
 There is nowhere to escape on the whiteboard: its limited area and the need to be
-readable at a distance constrain the kind of information that may be presented
+readable at a distance constrains the kind of information that may be presented
 upon it. It forces you to simplify, abstract, cut away the excess.
 
 I've had a lot of success with Miro boards with LLMs. Oftentimes you must be
 somewhat specific about what you want, telling it to give you standard UML
 diagrams, or a certain type of drawing for a particular problem.
 
-At least for me that unlocks a power in spotting design issues, and there are few
+At least for me that unlocks a power in spotting design issues, and there's few
 pieces of work where diagramming and whiteboarding aren't a tool I reach for.
 
 Teasing out the high level characteristics of a design by chiselling away at it
