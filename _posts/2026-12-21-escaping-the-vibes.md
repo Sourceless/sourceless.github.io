@@ -22,5 +22,5 @@ understanding. This is at the core of Agile, GDS-style delivery, XP, and a bunch
 of other philosophies. The key has always been frequent, high-bandwidth
 communication.
 
-Seriously, get around a whiteboard and talk with your voice. About problems to
-another human.
+Seriously, get around a whiteboard and talk to another human about problems.
+With your voice.

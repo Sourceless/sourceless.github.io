@@ -28,8 +28,8 @@ seven short ones. Here they all are, with a line from each.
 
 ### 4. [Escaping the Vibes]({% post_url 2026-12-21-escaping-the-vibes %})
 
-> Seriously, get around a whiteboard and talk with your voice. About problems to
-> another human.
+> Seriously, get around a whiteboard and talk to another human about problems.
+> With your voice.
 
 ### 5. [The Cost of Automatic Programming Machines]({% post_url 2026-12-21-the-cost-of-automatic-programming-machines %})
 
