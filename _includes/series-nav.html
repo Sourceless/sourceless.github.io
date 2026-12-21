@@ -1,0 +1,16 @@
+{% comment %}
+Box at the top of a post that is one part of a series, set by `series:` and
+`series_part:` in its front matter. It lists only the parts already published:
+with `future: false`, Jekyll never reads a post dated after the build, so a
+scheduled part cannot appear here as a broken link before its day. The daily
+deploy adds each new part as it goes live.
+{% endcomment %}
+{% assign parts = site.posts | where: "series", page.series | sort: "series_part" %}
+<nav class="series-nav" aria-label="Posts in the series {{ page.series }}">
+<p class="series-nav-title">{{ page.series }} &middot; part {{ page.series_part }}</p>
+<ol>
+{% for part in parts %}
+<li value="{{ part.series_part }}">{% if part.url == page.url %}<span aria-current="page">{{ part.title }}</span>{% else %}<a href="{{ part.url | relative_url }}">{{ part.title }}</a>{% endif %}</li>
+{% endfor %}
+</ol>
+</nav>

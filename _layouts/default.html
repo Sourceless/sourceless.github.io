@@ -123,7 +123,7 @@
                         while (hr.nextSibling) hr.nextSibling.remove();
                         hr.remove();
                     }
-                    var skip = clone.querySelectorAll('.page-title, .post-banner, .read-aloud, .post-meta, .post-nav');
+                    var skip = clone.querySelectorAll('.page-title, .post-banner, .read-aloud, .series-nav, .post-meta, .post-nav');
                     for (var i = 0; i < skip.length; i++) skip[i].remove();
                     return clone.innerText;
                 }
