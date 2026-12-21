@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The End of Programming"
-date: 2026-12-21
+date: 2026-12-21 00:00:00 +0000
 tags: [ai, llms, agentic engineering, software engineering, open models, the end of programming]
 summary: "Looking back at perhaps the most transformative year this industry has seen. Producing code has been commoditised, and open models will put it in everyone's hands. Part 1 of a series."
 series: "The End of Programming"

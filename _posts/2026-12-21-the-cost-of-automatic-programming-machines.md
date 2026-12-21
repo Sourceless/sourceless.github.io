@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Cost of Automatic Programming Machines"
-date: 2026-12-29
+date: 2026-12-21 00:04:00 +0000
 tags: [ai, llms, agentic engineering, software engineering, architecture, the end of programming]
 summary: "Programming was never truly difficult. What's left for the everyday engineer is, and there's a lot more of it. Part 5 of The End of Programming."
 series: "The End of Programming"

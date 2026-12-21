@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Escaping the Vibes"
-date: 2026-12-28
+date: 2026-12-21 00:03:00 +0000
 tags: [ai, llms, agentic engineering, software engineering, mentorship, the end of programming]
 summary: "Engineers are just as prone to shipping low quality garbage as anyone. Mentorship, stewardship and close partnership are the way out. Part 4 of The End of Programming."
 series: "The End of Programming"

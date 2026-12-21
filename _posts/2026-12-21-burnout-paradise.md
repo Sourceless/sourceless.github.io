@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Burnout Paradise"
-date: 2026-12-31
+date: 2026-12-21 00:06:00 +0000
 tags: [ai, llms, agentic engineering, software engineering, burnout, the end of programming]
 summary: "You are tired. You will be more tired. The world is moving on, and you have a lot to give; don't let it cost you too much. The final part of The End of Programming."
 series: "The End of Programming"

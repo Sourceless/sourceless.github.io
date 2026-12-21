@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Capital 'E' Engineer"
-date: 2026-12-22
+date: 2026-12-21 00:01:00 +0000
 tags: [ai, llms, agentic engineering, software engineering, formal methods, the end of programming]
 summary: "When programming becomes essentially free, what's left is hard problems. The person behind the wheel matters more than ever. Part 2 of The End of Programming."
 series: "The End of Programming"
